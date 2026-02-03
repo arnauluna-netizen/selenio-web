@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleni (Se)</title>
+    <style>
+        /* --- Reset básico --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f7;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* --- Header --- */
+        header {
+            background: linear-gradient(90deg, #2c3e50, #4a6fa5);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+
+        /* --- Navegación --- */
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 15px 0;
+            position: sticky;
+            top: 80px;
+            z-index: 900;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffd700;
+            text-decoration: underline;
+        }
+
+        /* --- Secciones --- */
+        section {
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 900px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        section ul {
+            margin-left: 20px;
+        }
+        section p {
+            margin: 10px 0;
+        }
+
+        img {
+            max-width: 300px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* --- Botón subir arriba --- */
+        #topBtn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: none;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+        #topBtn:hover {
+            background-color: #4a6fa5;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Seleni (Se)</h1>
+    <p>Número atòmic: 34</p>
+</header>
+
+<nav>
+    <a href="#portada">Portada</a>
+    <a href="#propietats">Propietats</a>
+    <a href="#obtencio">Obtenció</a>
+    <a href="#usos">Aplicacions</a>
+    <a href="#riscos">Riscos</a>
+    <a href="#curiositats">Curiositats</a>
+    <a href="#fonts">Fonts</a>
+</nav>
+
+<section id="portada">
+    <h2>Portada</h2>
+    <img src="selenio.jpg" alt="Seleni cristal">
+    <p>
+        El <strong>seleni</strong> és un element químic no metàl·lic que es troba en petites quantitats a la natura.
+        És important perquè s’utilitza en la indústria electrònica, en plaques solars i també és essencial
+        per al cos humà en petites dosis.
+    </p>
+</section>
+
+<section id="propietats">
+    <h2>A. Propietats i dades bàsiques</h2>
+    <ul>
+        <li><strong>Massa atòmica:</strong> 78,96 u</li>
+        <li><strong>Grup:</strong> 16 (calcògens)</li>
+        <li><strong>Període:</strong> 4</li>
+        <li><strong>Estat físic:</strong> Sòlid</li>
+        <li><strong>Color:</strong> Gris fosc o negre brillant</li>
+        <li><strong>Densitat:</strong> 4,81 g/cm³</li>
+        <li><strong>Punt de fusió:</strong> 221 °C</li>
+        <li><strong>Punt d’ebullició:</strong> 685 °C</li>
+    </ul>
+</section>
+
+<section id="obtencio">
+    <h2>B. Obtenció i presència a la natura</h2>
+    <p>
+        El seleni es troba en alguns minerals associats al coure, plom i plata.
+        També està present en petites quantitats en el sòl, el mar i els éssers vius.
+    </p>
+    <p>
+        Industrialment s’obté com a subproducte del refinament del coure.
+        Al laboratori es pot obtenir mitjançant processos químics controlats.
+    </p>
+</section>
+
+<section id="usos">
+    <h2>C. Aplicacions i usos</h2>
+    <ul>
+        <li>Fabricació de plaques solars i semiconductors</li>
+        <li>Indústria electrònica</li>
+        <li>Eliminació del color verd del vidre</li>
+        <li>Suplements alimentaris (en petites quantitats)</li>
+    </ul>
+</section>
+
+<section id="riscos">
+    <h2>D. Riscos i seguretat</h2>
+    <ul>
+        <li>Pot ser tòxic en grans quantitats</li>
+        <li>Alguns compostos són irritants</li>
+        <li>Cal utilitzar guants i ulleres de protecció</li>
+        <li>Evitar inhalar pols o vapors</li>
+    </ul>
+</section>
+
+<section id="curiositats">
+    <h2>E. Curiositats i context</h2>
+    <ul>
+        <li>Descobert l’any 1817 per Jöns Jakob Berzelius</li>
+        <li>El nom prové de Selene, deessa grega de la Lluna</li>
+        <li>Té propietats fotoelèctriques</li>
+        <li>És necessari per a la salut, però en excés és perjudicial</li>
+    </ul>
+</section>
+
+<section id="fonts">
+    <h2>F. Fonts d’informació</h2>
+    <ul>
+        <li>Viquipèdia – Seleni</li>
+        <li>Royal Society of Chemistry</li>
+        <li>Periodic Table</li>
+    </ul>
+</section>
+
+<footer>
+    <p>CFGM OL – M1664 Digitalització | Curs 25-26</p>
+</footer>
+
+<button id="topBtn" onclick="scrollToTop()">⬆️</button>
+
+<script>
+    // Mostrar botón subir arriba
+    const topBtn = document.getElementById('topBtn');
+    window.onscroll = () => {
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+            topBtn.style.display = "block";
+        } else {
+            topBtn.style.display = "none";
+        }
+    };
+
+    function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
